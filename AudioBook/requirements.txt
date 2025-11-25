@@ -1,0 +1,4 @@
+PyPDF4
+pyttsx3
+path
+tk
